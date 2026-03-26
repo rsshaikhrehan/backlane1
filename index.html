@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BACKLANE | Premium Streetwear</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <!-- Page Transition Overlay -->
+    <div class="page-transition"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="mobile-menu-toggle" id="mobile-menu-toggle">
+                <i data-lucide="menu"></i>
+            </div>
+            
+            <ul class="nav-links left-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#shop">Shop</a></li>
+            </ul>
+
+            <div class="logo">
+                <a href="#home">BACKLANE</a>
+            </div>
+
+            <ul class="nav-links right-links">
+                <li><a href="#collections">Collections</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+
+            <div class="nav-icons">
+                <button class="icon-btn"><i data-lucide="search"></i></button>
+                <button class="icon-btn"><i data-lucide="user"></i></button>
+                <button class="icon-btn"><i data-lucide="heart"></i></button>
+                <button class="icon-btn cart-trigger">
+                    <i data-lucide="shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobile-menu">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#shop">Shop</a></li>
+                <li><a href="#collections">Collections</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1552374196-1ab2a1c593e8?auto=format&fit=crop&q=80&w=1920" alt="Hero Background" referrerPolicy="no-referrer">
+        </div>
+        <div class="hero-content reveal">
+            <h1 class="hero-title">NOT FOR EVERYONE</h1>
+            <p class="hero-subtitle">Quietly bold. Built for identity.</p>
+            <a href="#shop" class="btn btn-primary">SHOP NOW</a>
+        </div>
+    </section>
+
+    <!-- Featured Collections -->
+    <section class="collections" id="collections">
+        <div class="container">
+            <div class="collection-grid">
+                <div class="collection-card reveal">
+                    <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&q=80&w=1000" alt="Urban Essentials" referrerPolicy="no-referrer">
+                    <div class="collection-overlay">
+                        <h3>Urban Essentials</h3>
+                        <a href="#shop" class="btn btn-outline">Explore</a>
+                    </div>
+                </div>
+                <div class="collection-card reveal">
+                    <img src="https://images.unsplash.com/photo-1550684848-fac1c5b4e853?auto=format&fit=crop&q=80&w=1000" alt="Limited Drops" referrerPolicy="no-referrer">
+                    <div class="collection-overlay">
+                        <h3>Limited Drops</h3>
+                        <a href="#shop" class="btn btn-outline">Shop Drops</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Grid -->
+    <section class="shop" id="shop">
+        <div class="container">
+            <h2 class="section-title reveal">NEW ARRIVALS</h2>
+            <div class="product-grid" id="product-grid">
+                <!-- Products will be injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Brand Story -->
+    <section class="brand-story reveal" id="about">
+        <div class="container">
+            <div class="story-grid">
+                <div class="story-image">
+                    <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?auto=format&fit=crop&q=80&w=1000" alt="Brand Story" referrerPolicy="no-referrer">
+                </div>
+                <div class="story-content">
+                    <h2 class="story-title">Not for everyone. Quietly bold.</h2>
+                    <p class="story-text">
+                        BACKLANE was born from the shadows of the city, where style meets substance. We don't follow trends; we create identities. Each piece is meticulously crafted for those who speak without saying a word.
+                    </p>
+                    <blockquote class="story-quote">
+                        "Fashion is what you buy, style is what you do with it."
+                    </blockquote>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof -->
+    <section class="social-proof reveal">
+        <div class="container">
+            <div class="logos-flex">
+                <span>VOGUE</span>
+                <span>GQ</span>
+                <span>HYPEBEAST</span>
+                <span>COMPLEX</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter reveal">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>JOIN THE INNER CIRCLE</h2>
+                <p>Get early access to drops and exclusive content.</p>
+                <form class="newsletter-form" id="newsletter-form">
+                    <input type="email" placeholder="ENTER YOUR EMAIL" required>
+                    <button type="submit" class="btn btn-primary">SUBSCRIBE</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>BACKLANE</h3>
+                    <p>Quietly bold. Built for identity.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>SHOP</h4>
+                    <ul>
+                        <li><a href="#">All Products</a></li>
+                        <li><a href="#">New Arrivals</a></li>
+                        <li><a href="#">Collections</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>SUPPORT</h4>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>FOLLOW</h4>
+                    <div class="social-icons">
+                        <a href="#"><i data-lucide="instagram"></i></a>
+                        <a href="#"><i data-lucide="twitter"></i></a>
+                        <a href="#"><i data-lucide="facebook"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 BACKLANE. ALL RIGHTS RESERVED.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar (Simple Mockup) -->
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>YOUR BAG</h3>
+            <button class="close-cart"><i data-lucide="x"></i></button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items injected by JS -->
+            <p class="empty-msg">Your bag is empty.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total-value">$0.00</span>
+            </div>
+            <button class="btn btn-primary w-full">CHECKOUT</button>
+        </div>
+    </div>
+    <div class="cart-overlay" id="cart-overlay"></div>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
